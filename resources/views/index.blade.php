@@ -74,10 +74,10 @@
     <section class="promo">
         <div class="container">
             <h2 class="section-title">PROMO 2026 - 2027</h2>
-            <div class="promo__videos" style="display: flex; gap: 20px;">
-                <video style="border-radius: 20px; flex: 1; width: 50%;" autoplay loop muted controls
+            <div class="promo__videos">
+                <video autoplay loop muted controls
                     src="{{ asset('/video/promo_2026.mp4') }}"></video>
-                <video style="border-radius: 20px; flex: 1; width: 50%;" autoplay loop muted controls
+                <video autoplay loop muted controls
                     src="{{ asset('/video/promo_2027.mp4') }}"></video>
             </div>
         </div>

@@ -1,0 +1,20 @@
+// ===== Promo block =====
+
+.promo__videos {
+    display: flex;
+    gap: 20px;
+
+    video {
+        flex: 1;
+        width: 50%;
+        border-radius: 20px;
+    }
+
+    @media (max-width: 768px) {
+        flex-direction: column;
+
+        video {
+            width: 100%;
+        }
+    }
+}
